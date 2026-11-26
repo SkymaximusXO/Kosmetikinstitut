@@ -1,0 +1,106 @@
+# ------------------------------------------------------------
+# PREISLISTE – hier Preise ändern, die Seite /preise/ aktualisiert sich automatisch.
+# Jede Kategorie hat: id (Anker in der URL), titel, farbe (Farbpunkt), hinweis (optional)
+# und eine Liste "leistungen" mit name, dauer (optional), preis.
+# ------------------------------------------------------------
+
+- id: permanent-make-up
+  titel: Permanent Make-up
+  farbe: "#6B5446"
+  hinweis: "Nacharbeit innerhalb von 1 Monat: 50 €. Auffrischung innerhalb eines Jahres: 150 €. Ab dem 2. Jahr gilt der volle Preis. Modelle erhalten 25 % Rabatt auf jede PMU-Leistung inklusive Nacharbeit."
+  leistungen:
+    - name: Augenbrauen Schattierung (Pudertechnik)
+      preis: "330 €"
+    - name: Wimpernkranzverdichtung oben
+      preis: "150 €"
+    - name: Wimpernkranzverdichtung unten
+      preis: "100 €"
+    - name: Lidstrich oben
+      preis: "ab 250 €"
+    - name: Lidstrich unten
+      preis: "ab 120 €"
+    - name: Lippenkontur
+      preis: "250 €"
+    - name: Lippenkontur mit Teilschattierung
+      preis: "300 €"
+    - name: Lippenkontur mit Vollschattierung
+      preis: "350 €"
+
+- id: kosmetik
+  titel: Gesichtsbehandlungen
+  farbe: "#D9A99C"
+  leistungen:
+    - name: Klassische Gesichtsbehandlung (Basis) – ideal für den ersten Besuch
+      dauer: ca. 45 Min.
+      preis: "ab 70 €"
+    - name: Intensive Anti-Aging Behandlung
+      dauer: ca. 60 Min.
+      preis: "ab 99 €"
+    - name: Luxus Gesichtsbehandlung
+      dauer: ca. 90 Min.
+      preis: "ab 140 €"
+    - name: Behandlung bei zu Akne neigender Haut
+      dauer: ca. 60 Min.
+      preis: "ab 75 €"
+    - name: Carboxytherapie (nadelfreie CO2-Behandlung)
+      dauer: ca. 60 Min.
+      preis: "ab 95 €"
+
+- id: micro-needling
+  titel: Micro-Needling
+  farbe: "#B98A86"
+  leistungen:
+    - name: Gesicht inkl. Hyaluron
+      preis: "120 €"
+    - name: Gesicht mit Hals und Dekolleté
+      preis: "170 €"
+    - name: Augenpartie
+      preis: "ab 30 €"
+    - name: Hände
+      preis: "ab 45 €"
+
+- id: extras
+  titel: Massagen & Extras
+  farbe: "#C9B8AE"
+  leistungen:
+    - name: "Gesichtsmassage: Lymphdrainage"
+      preis: "ab 40 €"
+    - name: "Gesichtsmassage: Muskelmodellage „Lifting“"
+      preis: "ab 40 €"
+    - name: "Gesichtsmassage: Bagua mit Edelsteinen"
+      preis: "ab 15 €"
+    - name: Sauerstoff
+      preis: "ab 30 €"
+    - name: Wax Oberlippe
+      preis: "8 €"
+    - name: Wax Kinn
+      preis: "10 €"
+    - name: Wax Wangen
+      preis: "15 €"
+
+- id: wimpern
+  titel: Wimpern & Augenbrauen
+  farbe: "#4A3A3F"
+  leistungen:
+    - name: Wimpernverlängerung
+      preis: "60–120 €"
+    - name: Auffüllen nach 2 Wochen
+      preis: "50 €"
+    - name: Auffüllen nach 3 Wochen
+      preis: "60 €"
+    - name: Wimpernlaminierung
+      preis: "50 €"
+    - name: Wimpernlifting
+      preis: "auf Anfrage"
+    - name: Augenbrauenlifting
+      preis: "auf Anfrage"
+    - name: Wimpern färben
+      preis: "12 €"
+    - name: Augenbrauen färben
+      preis: "10 €"
+    - name: Augenbrauen Henna (längere Haltbarkeit)
+      preis: "29 €"
+    - name: Augenbrauenkorrektur
+      preis: "5 €"
+    - name: Augenbrauenkorrektur mit Formgestaltung
+      preis: "10 €"

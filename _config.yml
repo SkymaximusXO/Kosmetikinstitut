@@ -1,0 +1,38 @@
+# ------------------------------------------------------------
+# Kosmetikinstitut N. Nebova – Website-Einstellungen
+# ------------------------------------------------------------
+title: "Kosmetikinstitut N. Nebova"
+description: "Permanent Make-up, Kosmetik, Augenbrauen- und Wimpernlifting in Bergisch Gladbach."
+lang: de
+
+# Solange die Seite unter skymaximusxo.github.io/kosmetikinstitut läuft:
+url: "https://skymaximusxo.github.io"
+baseurl: "/kosmetikinstitut"
+# Nach dem Umzug der Domain diese zwei Zeilen ersetzen durch:
+# url: "https://www.kosmetik-natali.de"
+# baseurl: ""
+
+# Kontaktdaten (werden überall auf der Seite verwendet)
+inhaberin: "Nataliya Nebova"
+strasse: "Handstraße 134"
+plz_ort: "51469 Bergisch Gladbach"
+telefon: "0157 / 725 668 55"
+telefon_link: "+4915772566855"
+whatsapp: "4915772566855"
+email: "info@kosmetik-natali.de"
+ust_id: "DE 286374120"
+oeffnungszeiten: "Termine nach Vereinbarung"
+instagram: "https://www.instagram.com/nebova_pmu"
+facebook: "https://www.facebook.com/nebovacosmetics/"
+maps: "https://www.google.com/maps/search/?api=1&query=Kosmetikinstitut+N.+Nebova+Handstra%C3%9Fe+134+Bergisch+Gladbach"
+
+# Kontaktformular: bei formspree.io ein Formular anlegen und die ID hier eintragen
+# (z. B. "xyzabcd"). Solange leer, wird kein Formular angezeigt.
+formspree_id: ""
+
+plugins:
+  - jekyll-sitemap
+
+exclude:
+  - README.md
+  - tools/

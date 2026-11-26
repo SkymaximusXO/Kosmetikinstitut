@@ -1,0 +1,46 @@
+---
+layout: default
+title: Preise
+description: "Preisliste Kosmetikinstitut N. Nebova: Permanent Make-up, Gesichtsbehandlungen, Micro-Needling, Wimpern und Augenbrauen."
+---
+<!-- Die Preise selbst stehen in _data/preise.yml -->
+
+<header class="page-head">
+  <div class="wrap">
+    <h1>Preise</h1>
+    <p class="lead">Alle Leistungen auf einen Blick. Preise können je nach Hautzustand, Bedarf und verwendeten Produkten abweichen.</p>
+  </div>
+</header>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <nav class="price-nav" aria-label="Kategorien">
+      {% for kat in site.data.preise %}<a href="#{{ kat.id }}"><span class="dot" style="--c:{{ kat.farbe }}"></span>{{ kat.titel }}</a>{% endfor %}
+    </nav>
+    <div class="price-layout">
+      <div>
+        {% for kat in site.data.preise %}
+        <section class="price-cat" id="{{ kat.id }}">
+          <h2><span class="dot" style="--c:{{ kat.farbe }}"></span>{{ kat.titel }}</h2>
+          <ul class="price-list">
+            {% for l in kat.leistungen %}
+            <li>
+              <span class="name">{{ l.name }}{% if l.dauer %}<small>{{ l.dauer }}</small>{% endif %}</span>
+              <span class="preis">{{ l.preis }}</span>
+            </li>
+            {% endfor %}
+          </ul>
+          {% if kat.hinweis %}<p class="price-note">{{ kat.hinweis }}</p>{% endif %}
+        </section>
+        {% endfor %}
+      </div>
+      <aside class="price-aside">
+        <h3>Gutscheine</h3>
+        <p>Geschenkgutscheine gibt es ab 10 € – für jede Behandlung oder als Wertgutschein.</p>
+        <h3>Erster Besuch?</h3>
+        <p>Die Hautdiagnose ist kostenlos. Wir empfehlen die klassische Basis-Behandlung zum Kennenlernen.</p>
+        <a class="btn btn-small" href="https://wa.me/{{ site.whatsapp }}">Termin per WhatsApp</a>
+      </aside>
+    </div>
+  </div>
+</section>

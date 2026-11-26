@@ -1,0 +1,59 @@
+---
+layout: default
+title: Kosmetik-Behandlungen
+description: "Gesichtsbehandlungen in Bergisch Gladbach: Basis, Intensiv Anti-Aging, Luxus, Aknebehandlung, Micro-Needling, Carboxytherapie und Gesichtsmassagen."
+---
+
+<header class="page-head">
+  <div class="wrap split">
+    <div>
+      <p class="crumb"><a href="{{ '/leistungen/' | relative_url }}">Leistungen</a></p>
+      <h1>Kosmetik-Behandlungen</h1>
+      <p class="lead">Gesichtsbehandlungen, die zu Ihrer Haut passen – mit Hautanalyse, Wirkstoffen und viel Zeit für Entspannung.</p>
+      <div class="actions">
+        <a class="btn" href="https://wa.me/{{ site.whatsapp }}">Termin per WhatsApp</a>
+        <a class="btn btn-ghost" href="{{ '/preise/' | relative_url }}#kosmetik">Alle Preise</a>
+      </div>
+    </div>
+    <div class="ph ph-arch"><span>Foto: Gesichtsbehandlung im Studio</span></div>
+  </div>
+</header>
+
+<section class="section section-dark">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Unsere Pakete</h2>
+      <p class="lead" style="color:rgba(243,241,242,.75)">Die Basis-Behandlung ist ideal für den ersten Besuch.</p>
+    </div>
+    <div class="packages">
+      {% for paket in site.data.pakete %}
+      <div class="package">
+        <h3>{{ paket.name }}</h3>
+        <p class="price">{{ paket.preis }}</p>
+        <p class="meta">{{ paket.dauer }}. {{ paket.fuer }}</p>
+        <ul>
+          {% for schritt in paket.schritte %}<li>{{ schritt }}</li>{% endfor %}
+        </ul>
+        <a class="btn btn-outline-light btn-small" href="https://wa.me/{{ site.whatsapp }}?text=Hallo,%20ich%20m%C3%B6chte%20einen%20Termin%20f%C3%BCr%20die%20{{ paket.name }}-Behandlung.">{{ paket.name }} buchen</a>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap prose">
+    <h2 style="margin-top:0">Weitere Behandlungen</h2>
+    <h3>Behandlung bei zu Akne neigender Haut</h3>
+    <p>Gründliche Reinigung und Pflege für unreine Haut. Ca. 60 Minuten, ab 75 €.</p>
+    <h3>Micro-Needling</h3>
+    <p>Regt die Haut zur Erneuerung an. Für das Gesicht inklusive Hyaluron 120 €, mit Hals und Dekolleté 170 €. Auch für Augenpartie und Hände.</p>
+    <h3>Carboxytherapie</h3>
+    <p>Nadelfreie CO2-Behandlung, ca. 60 Minuten, ab 95 €.</p>
+    <h3>Gesichtsmassagen</h3>
+    <p>Lymphdrainage, Muskelmodellage „Lifting“ oder Bagua-Massage mit Edelsteinen.</p>
+    <h3>Make-up für besondere Anlässe</h3>
+    <p>Für Hochzeit, Feier oder Fotoshooting – fragen Sie uns nach einem Termin.</p>
+    <p class="price-note">Preise können je nach Hautzustand, Bedarf und verwendeten Produkten abweichen.</p>
+  </div>
+</section>

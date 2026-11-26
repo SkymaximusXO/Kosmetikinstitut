@@ -1,0 +1,44 @@
+---
+layout: default
+title: Kontakt
+description: "Kontakt und Termine: Kosmetikinstitut N. Nebova, Handstraße 134, 51469 Bergisch Gladbach. Telefon und WhatsApp 0157 / 725 668 55."
+---
+
+<header class="page-head">
+  <div class="wrap">
+    <h1>Kontakt</h1>
+    <p class="lead">Am schnellsten erreichen Sie uns per WhatsApp. Wir antworten mit einem passenden Termin.</p>
+  </div>
+</header>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap contact-grid">
+    <div>
+      <ul class="contact-ways">
+        <li><strong>WhatsApp oder Anruf</strong><a href="https://wa.me/{{ site.whatsapp }}">{{ site.telefon }}</a></li>
+        <li><strong>E-Mail</strong><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+        <li><strong>Adresse</strong><span>{{ site.strasse }}, {{ site.plz_ort }}</span><br><a style="font-family:var(--sans);font-size:1rem;color:var(--rosenholz)" href="{{ site.maps }}">Route in Google Maps</a></li>
+        <li><strong>Öffnungszeiten</strong><span>{{ site.oeffnungszeiten }}</span></li>
+      </ul>
+    </div>
+    <div>
+      {% if site.formspree_id != "" %}
+      <h2>Nachricht senden</h2>
+      <form action="https://formspree.io/f/{{ site.formspree_id }}" method="POST">
+        <label for="name">Ihr Name</label>
+        <input id="name" name="name" required autocomplete="name">
+        <label for="email">Ihre E-Mail</label>
+        <input id="email" name="email" type="email" required autocomplete="email">
+        <label for="tel">Ihr Telefon (optional)</label>
+        <input id="tel" name="telefon" type="tel" autocomplete="tel">
+        <label for="msg">Ihre Nachricht</label>
+        <textarea id="msg" name="nachricht" rows="5" required></textarea>
+        <label class="check"><input type="checkbox" required> Ich habe die <a href="{{ '/datenschutz/' | relative_url }}">Datenschutzerklärung</a> gelesen und bin mit der Verarbeitung meiner Angaben einverstanden.</label>
+        <button class="btn" type="submit">Nachricht senden</button>
+      </form>
+      {% else %}
+      <div class="ph ph-square"><span>Foto: Eingang oder Studio von außen</span></div>
+      {% endif %}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,19 @@
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Startseite">
+      <span class="brand-name">N. Nebova</span>
+      <span class="brand-sub">Kosmetikinstitut</span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="hauptnav">Menü</button>
+    <nav id="hauptnav" class="nav" aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="{{ '/leistungen/' | relative_url }}">Leistungen</a></li>
+        <li><a href="{{ '/preise/' | relative_url }}">Preise</a></li>
+        <li><a href="{{ '/produkte/' | relative_url }}">Produkte</a></li>
+        <li><a href="{{ '/ueber-uns/' | relative_url }}">Über uns</a></li>
+        <li><a href="{{ '/kontakt/' | relative_url }}">Kontakt</a></li>
+      </ul>
+      <a class="btn btn-small" href="https://wa.me/{{ site.whatsapp }}">Termin per WhatsApp</a>
+    </nav>
+  </div>
+</header>

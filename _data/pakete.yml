@@ -1,0 +1,37 @@
+# Die drei Gesichtsbehandlungs-Pakete (Startseite und Seite "Kosmetik-Behandlungen")
+- name: Basis
+  preis: "ab 70 €"
+  dauer: ca. 45 Min.
+  fuer: Für den ersten Besuch und die regelmäßige Pflege.
+  schritte:
+    - Hautreinigung
+    - Peeling
+    - Hautanalyse
+    - Tiefenreinigung
+    - Maske
+    - Abschlusspflege passend zum Hauttyp
+
+- name: Intensiv
+  preis: "ab 99 €"
+  dauer: ca. 60 Min.
+  fuer: Anti-Aging mit Wirkstoffen und Massage.
+  schritte:
+    - Hautreinigung
+    - Enzym- oder Fruchtsäurepeeling
+    - Wirkstoffampulle oder Serum
+    - Massage von Gesicht, Hals und Dekolleté
+    - Beautymaske passend zum Hauttyp
+    - Abschlusspflege
+
+- name: Luxus
+  preis: "ab 140 €"
+  dauer: ca. 90 Min.
+  fuer: Gesicht, Hals und Dekolleté plus kleine Handmassage.
+  schritte:
+    - Hautreinigung und Hautanalyse
+    - Fruchtsäure- oder Enzympeeling nach Bedarf
+    - Wirkstoffampulle oder Serum
+    - Massage
+    - Beautymaske und Algenmaske
+    - Kleine Handmassage
+    - Abschlusspflege
