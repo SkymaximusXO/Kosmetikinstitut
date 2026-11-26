@@ -6,7 +6,7 @@ GitHub собирает сайт сам после каждого коммита
 ## Как включить сайт
 
 1. **Settings → Pages → Source: Deploy from a branch**, ветка `main`, папка `/ (root)`.
-2. Через 1–2 минуты сайт будет на `https://skymaximusxo.github.io/kosmetikinstitut/`.
+2. Через 1–2 минуты сайт будет на `https://skymaximusxo.github.io/Kosmetikinstitut/`.
 
 ## Где что менять
 

@@ -5,9 +5,9 @@ title: "Kosmetikinstitut N. Nebova"
 description: "Permanent Make-up, Kosmetik, Augenbrauen- und Wimpernlifting in Bergisch Gladbach."
 lang: de
 
-# Solange die Seite unter skymaximusxo.github.io/kosmetikinstitut läuft:
+# Solange die Seite unter skymaximusxo.github.io/Kosmetikinstitut läuft:
 url: "https://skymaximusxo.github.io"
-baseurl: "/kosmetikinstitut"
+baseurl: "/Kosmetikinstitut"
 # Nach dem Umzug der Domain diese zwei Zeilen ersetzen durch:
 # url: "https://www.kosmetik-natali.de"
 # baseurl: ""
