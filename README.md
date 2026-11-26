@@ -61,4 +61,4 @@ gem install bundler jekyll jekyll-sitemap
 jekyll serve
 ```
 
-Шрифты Bodoni Moda и Jost лежат локально в `assets/fonts` (лицензия OFL), Google Fonts не используется. Это важно для DSGVO.
+Шрифты Newsreader и Jost лежат локально в `assets/fonts` (лицензия OFL), Google Fonts не используется. Это важно для DSGVO.

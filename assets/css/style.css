@@ -4,16 +4,16 @@
    ============================================================ */
 
 @font-face {
-  font-family: "Bodoni Moda";
-  src: url("../fonts/BodoniModa.woff") format("woff");
-  font-weight: 400 900;
+  font-family: "Newsreader";
+  src: url("../fonts/Newsreader.woff") format("woff");
+  font-weight: 200 800;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
-  font-family: "Bodoni Moda";
-  src: url("../fonts/BodoniModa-Italic.woff") format("woff");
-  font-weight: 400 900;
+  font-family: "Newsreader";
+  src: url("../fonts/Newsreader-Italic.woff") format("woff");
+  font-weight: 200 800;
   font-style: italic;
   font-display: swap;
 }
@@ -33,9 +33,9 @@
   --taupe: #6B5446;       /* Brauen-Pigment */
   --nude: #D9A99C;        /* Haut / Lippen */
   --nebel: #E2DADE;       /* Linien */
-  --grau: #6A5F68;        /* Nebentext */
+  --grau: #5B5059;        /* Nebentext */
 
-  --serif: "Bodoni Moda", "Didot", "Bodoni 72", Georgia, serif;
+  --serif: "Newsreader", Georgia, "Times New Roman", serif;
   --sans: "Jost", "Futura", "Avenir Next", system-ui, sans-serif;
 
   --wrap: 1180px;
@@ -61,15 +61,14 @@ a:hover { color: var(--pflaume); }
 
 h1, h2, h3 {
   font-family: var(--serif);
-  font-weight: 400;
+  font-weight: 500;
   line-height: 1.1;
   margin: 0 0 .5em;
-  letter-spacing: -0.01em;
-  font-variation-settings: "opsz" 72;
+  letter-spacing: -0.015em;
 }
 h1 { font-size: clamp(2.5rem, 5.6vw, 4.6rem); }
 h2 { font-size: clamp(1.9rem, 3.4vw, 2.75rem); }
-h3 { font-size: 1.45rem; line-height: 1.2; font-variation-settings: "opsz" 28; }
+h3 { font-size: 1.45rem; line-height: 1.2; }
 p { margin: 0 0 1em; max-width: 62ch; }
 .lead { font-size: 1.2rem; line-height: 1.6; color: var(--grau); }
 
@@ -113,7 +112,7 @@ p { margin: 0 0 1em; max-width: 62ch; }
 }
 .header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 76px; gap: 1rem; }
 .brand { text-decoration: none; color: var(--pflaume); display: flex; flex-direction: column; line-height: 1; }
-.brand-name { font-family: var(--serif); font-size: 1.65rem; font-style: italic; }
+.brand-name { font-family: var(--serif); font-size: 1.65rem; font-style: italic; font-weight: 500; }
 .brand-sub { font-size: .8rem; color: var(--grau); margin-top: .3rem; letter-spacing: .02em; }
 .nav { display: flex; align-items: center; gap: 2rem; }
 .nav ul { list-style: none; display: flex; gap: 1.6rem; margin: 0; padding: 0; }
@@ -165,7 +164,7 @@ p { margin: 0 0 1em; max-width: 62ch; }
 
 /* ---------- Pigment-Farbpalette (Leistungen) ---------- */
 .palette { margin-top: clamp(2.5rem, 5vw, 3.5rem); }
-.palette-q { font-family: var(--serif); font-style: italic; font-size: 1.2rem; margin-bottom: 1rem; }
+.palette-q { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: 1.25rem; margin-bottom: 1rem; }
 .palette ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: clamp(1rem, 2.6vw, 1.9rem); }
 .palette a { display: flex; flex-direction: column; align-items: center; gap: .6rem; text-decoration: none; color: var(--pflaume); font-size: .95rem; font-weight: 500; }
 .swatch {
@@ -334,7 +333,7 @@ form .btn { margin-top: 1.25rem; cursor: pointer; }
 .site-footer a { color: var(--porzellan); }
 .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1.2fr .8fr; gap: var(--gap); }
 .footer-grid address { font-style: normal; }
-.footer-brand { font-family: var(--serif); font-style: italic; font-size: 1.8rem; color: var(--porzellan); margin-bottom: .2rem; }
+.footer-brand { font-family: var(--serif); font-style: italic; font-weight: 500; font-size: 1.8rem; color: var(--porzellan); margin-bottom: .2rem; }
 .footer-legal { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid rgba(243,241,242,.15); font-size: .9rem; }
 .footer-legal a + a { margin-left: 1.25rem; }
 @media (max-width: 860px) { .footer-grid { grid-template-columns: 1fr 1fr; } }
