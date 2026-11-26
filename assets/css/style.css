@@ -367,3 +367,8 @@ form .btn { margin-top: 1.25rem; cursor: pointer; }
 @media (max-width: 860px) { .page-head .split .arch-frame { justify-self: center; max-width: 270px; margin-top: 1rem; } }
 @media (max-width: 860px) { .arch-frame::before { inset: -9px -9px 9px 9px; } }
 .shimmer.soft { -webkit-mask-image: linear-gradient(to bottom, #000 55%, transparent); mask-image: linear-gradient(to bottom, #000 55%, transparent); }
+
+/* ---------- Fotos ---------- */
+.product-list img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; margin-bottom: 1rem; }
+.studio-video { width: 100%; max-width: 960px; display: block; border-radius: var(--r); box-shadow: var(--schatten); background: var(--beere); aspect-ratio: 16 / 9; }
+.certs .ph { background: #fff; }

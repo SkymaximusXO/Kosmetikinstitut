@@ -11,7 +11,7 @@ description: "Kosmetikinstitut N. Nebova in Bergisch Gladbach: persönliche Bera
       <h1>Über uns</h1>
       <p class="lead">Schönheit ist ein Geschenk der Natur. Wir helfen Ihnen, sie zu pflegen und zu betonen.</p>
     </div>
-    <div class="arch-frame"><div class="ph ph-arch"><span>Foto: Porträt Nataliya Nebova</span></div></div>
+    <div class="arch-frame"><div class="ph ph-arch"><img src="{{ '/assets/img/natali-portrait.webp' | relative_url }}" alt="Porträt von Nataliya Nebova" fetchpriority="high" style="object-position:30% center"></div></div>
   </div>
 </header>
 
@@ -27,10 +27,19 @@ description: "Kosmetikinstitut N. Nebova in Bergisch Gladbach: persönliche Bera
   </div>
   <div class="wrap" style="margin-top:1.5rem">
     <div class="certs">
-      <div class="ph ph-portrait"><span>Zertifikat 1</span></div>
-      <div class="ph ph-portrait"><span>Zertifikat 2</span></div>
-      <div class="ph ph-portrait"><span>Zertifikat 3</span></div>
+      <div class="ph ph-portrait"><img src="{{ '/assets/img/zertifikat-fachkosmetikerin.webp' | relative_url }}" alt="Urkunde Fachkosmetikerin, Cosmodermis-Akademie" loading="lazy" style="object-fit:contain;background:#fff;padding:6%"></div>
+      <div class="ph ph-portrait"><img src="{{ '/assets/img/zertifikat-pmgroup.webp' | relative_url }}" alt="Zertifikat Permanent Make-up, PM Group" loading="lazy" style="object-fit:contain;background:#fff;padding:6%"></div>
+      <div class="ph ph-portrait"><img src="{{ '/assets/img/zertifikat-pmu-diplom.webp' | relative_url }}" alt="Diplom Permanent Make-up, Contour Lines" loading="lazy" style="object-fit:contain;background:#fff;padding:6%"></div>
     </div>
+  </div>
+</section>
+
+<section class="section section-blush">
+  <div class="wrap">
+    <div class="section-head"><span class="script">Ein Blick hinein</span><h2>Das Studio im Video</h2></div>
+    <video class="studio-video" controls playsinline preload="none" poster="{{ '/assets/img/studio-video-poster.webp' | relative_url }}">
+      <source src="{{ '/assets/video/studio.mp4' | relative_url }}" type="video/mp4">
+    </video>
   </div>
 </section>
 
@@ -38,9 +47,9 @@ description: "Kosmetikinstitut N. Nebova in Bergisch Gladbach: persönliche Bera
   <div class="wrap">
     <div class="section-head"><h2>Das Studio</h2><p class="lead">{{ site.strasse }}, {{ site.plz_ort }}</p></div>
     <div class="gallery">
-      <div class="ph"><span>Studio 1 (großes Bild)</span></div>
-      <div class="ph"><span>Studio 2</span></div>
-      <div class="ph"><span>Studio 3</span></div>
+      <div class="ph"><img src="{{ '/assets/img/studio-raum.webp' | relative_url }}" alt="Behandlungsraum im Kosmetikinstitut" loading="lazy"></div>
+      <div class="ph"><img src="{{ '/assets/img/studio-eingang.webp' | relative_url }}" alt="Eingang zum Studio in der Handstraße" loading="lazy"></div>
+      <div class="ph"><img src="{{ '/assets/img/zertifikate-wand.webp' | relative_url }}" alt="Wand mit Zertifikaten" loading="lazy"></div>
     </div>
   </div>
 </section>
