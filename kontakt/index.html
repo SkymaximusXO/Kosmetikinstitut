@@ -5,6 +5,7 @@ description: "Kontakt und Termine: Kosmetikinstitut N. Nebova, Handstraße 134, 
 ---
 
 <header class="page-head">
+  <div class="shimmer soft" aria-hidden="true"><i></i><i></i><i></i></div>
   <div class="wrap">
     <h1>Kontakt</h1>
     <p class="lead">Am schnellsten erreichen Sie uns per WhatsApp. Wir antworten mit einem passenden Termin.</p>
@@ -15,10 +16,10 @@ description: "Kontakt und Termine: Kosmetikinstitut N. Nebova, Handstraße 134, 
   <div class="wrap contact-grid">
     <div>
       <ul class="contact-ways">
-        <li><strong>WhatsApp oder Anruf</strong><a href="https://wa.me/{{ site.whatsapp }}">{{ site.telefon }}</a></li>
-        <li><strong>E-Mail</strong><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
-        <li><strong>Adresse</strong><span>{{ site.strasse }}, {{ site.plz_ort }}</span><br><a style="font-family:var(--sans);font-size:1rem;color:var(--rosenholz)" href="{{ site.maps }}">Route in Google Maps</a></li>
-        <li><strong>Öffnungszeiten</strong><span>{{ site.oeffnungszeiten }}</span></li>
+        <li><strong>WhatsApp oder Anruf</strong><a class="big" href="https://wa.me/{{ site.whatsapp }}">{{ site.telefon }}</a></li>
+        <li><strong>E-Mail</strong><a class="big" href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+        <li><strong>Adresse</strong><span class="big">{{ site.strasse }}, {{ site.plz_ort }}</span><br><a href="{{ site.maps }}">Route in Google Maps</a></li>
+        <li><strong>Öffnungszeiten</strong><span class="big">{{ site.oeffnungszeiten }}</span></li>
       </ul>
     </div>
     <div>
@@ -37,7 +38,7 @@ description: "Kontakt und Termine: Kosmetikinstitut N. Nebova, Handstraße 134, 
         <button class="btn" type="submit">Nachricht senden</button>
       </form>
       {% else %}
-      <div class="ph ph-square"><span>Foto: Eingang oder Studio von außen</span></div>
+      <div class="arch-frame"><div class="ph ph-arch"><span>Foto: Eingang oder Studio von außen</span></div></div>
       {% endif %}
     </div>
   </div>

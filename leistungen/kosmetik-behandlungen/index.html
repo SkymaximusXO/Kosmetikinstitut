@@ -5,6 +5,7 @@ description: "Gesichtsbehandlungen in Bergisch Gladbach: Basis, Intensiv Anti-Ag
 ---
 
 <header class="page-head">
+  <div class="shimmer soft" aria-hidden="true"><i></i><i></i><i></i></div>
   <div class="wrap split">
     <div>
       <p class="crumb"><a href="{{ '/leistungen/' | relative_url }}">Leistungen</a></p>
@@ -12,29 +13,29 @@ description: "Gesichtsbehandlungen in Bergisch Gladbach: Basis, Intensiv Anti-Ag
       <p class="lead">Gesichtsbehandlungen, die zu Ihrer Haut passen – mit Hautanalyse, Wirkstoffen und viel Zeit für Entspannung.</p>
       <div class="actions">
         <a class="btn" href="https://wa.me/{{ site.whatsapp }}">Termin per WhatsApp</a>
-        <a class="btn btn-ghost" href="{{ '/preise/' | relative_url }}#kosmetik">Alle Preise</a>
+        <a class="btn btn-soft" href="{{ '/preise/' | relative_url }}#kosmetik">Alle Preise</a>
       </div>
     </div>
-    <div class="ph ph-arch"><span>Foto: Gesichtsbehandlung im Studio</span></div>
+    <div class="arch-frame"><div class="ph ph-arch"><span>Foto: Gesichtsbehandlung im Studio</span></div></div>
   </div>
 </header>
 
-<section class="section section-dark">
+<section class="section section-blush">
   <div class="wrap">
     <div class="section-head">
       <h2>Unsere Pakete</h2>
-      <p class="lead" style="color:rgba(243,241,242,.75)">Die Basis-Behandlung ist ideal für den ersten Besuch.</p>
+      <p class="lead">Die Basis-Behandlung ist ideal für den ersten Besuch.</p>
     </div>
     <div class="packages">
       {% for paket in site.data.pakete %}
       <div class="package">
         <h3>{{ paket.name }}</h3>
         <p class="price">{{ paket.preis }}</p>
-        <p class="meta">{{ paket.dauer }}. {{ paket.fuer }}</p>
+        <p class="meta">{{ paket.dauer }}<br>{{ paket.fuer }}</p>
         <ul>
           {% for schritt in paket.schritte %}<li>{{ schritt }}</li>{% endfor %}
         </ul>
-        <a class="btn btn-outline-light btn-small" href="https://wa.me/{{ site.whatsapp }}?text=Hallo,%20ich%20m%C3%B6chte%20einen%20Termin%20f%C3%BCr%20die%20{{ paket.name }}-Behandlung.">{{ paket.name }} buchen</a>
+        <a class="btn btn-small" href="https://wa.me/{{ site.whatsapp }}?text=Hallo,%20ich%20m%C3%B6chte%20einen%20Termin%20f%C3%BCr%20die%20{{ paket.name }}-Behandlung.">{{ paket.name }} buchen</a>
       </div>
       {% endfor %}
     </div>

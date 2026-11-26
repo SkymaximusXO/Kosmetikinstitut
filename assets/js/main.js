@@ -6,14 +6,28 @@ if (toggle && nav) {
     const open = nav.classList.toggle('open');
     toggle.setAttribute('aria-expanded', open);
     toggle.textContent = open ? 'Schließen' : 'Menü';
+    document.body.style.overflow = open ? 'hidden' : '';
   });
 }
 
+// Header bekommt beim Scrollen einen Hintergrund, WhatsApp-Leiste erscheint auf dem Handy
+const header = document.querySelector('.site-header');
+const cta = document.querySelector('.mobile-cta');
+const onScroll = () => {
+  const y = window.scrollY;
+  header && header.classList.toggle('scrolled', y > 20);
+  if (cta) {
+    const nearEnd = window.innerHeight + y > document.body.scrollHeight - 700;
+    cta.classList.toggle('show', y > 500 && !nearEnd);
+  }
+};
+window.addEventListener('scroll', onScroll, { passive: true });
+onScroll();
+
 // Aktuelle Seite in der Navigation markieren
-const path = location.pathname.replace(/index\.html$/, '');
+const path = location.pathname;
 document.querySelectorAll('.nav ul a').forEach(a => {
-  const href = new URL(a.href).pathname;
-  if (path.startsWith(href)) a.setAttribute('aria-current', 'page');
+  if (path.startsWith(new URL(a.href).pathname)) a.setAttribute('aria-current', 'page');
 });
 
 // Jahreszahl im Footer

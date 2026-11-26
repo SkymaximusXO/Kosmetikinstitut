@@ -4,100 +4,103 @@ description: "Permanent Make-up, Kosmetik, Augenbrauen- und Wimpernlifting bei N
 ---
 
 <section class="hero">
+  <div class="shimmer" aria-hidden="true"><i></i><i></i><i></i></div>
   <div class="wrap hero-grid">
     <div>
-      <h1>Schönheit, die man erst auf den zweiten Blick bemerkt.</h1>
-      <p class="lead">Permanent Make-up, Gesichtsbehandlungen und Lifting für Brauen und Wimpern – persönlich beraten von Nataliya Nebova in Bergisch Gladbach.</p>
+      <span class="script">Willkommen bei Natali</span>
+      <h1>Schönheit, die man erst auf den zweiten Blick bemerkt</h1>
+      <p class="lead">Permanent Make-up, Gesichtsbehandlungen und Lifting für Brauen und Wimpern. Persönlich, ruhig und mit viel Zeit für Sie – in Bergisch Gladbach.</p>
       <div class="actions">
-        <a class="btn" href="https://wa.me/{{ site.whatsapp }}">Termin per WhatsApp</a>
-        <a class="btn btn-ghost" href="{{ '/preise/' | relative_url }}">Preise ansehen</a>
+        <a class="btn" href="https://wa.me/{{ site.whatsapp }}">{% include wa-icon.html %}Termin per WhatsApp</a>
+        <a class="btn btn-soft" href="{{ '/preise/' | relative_url }}">Preise ansehen</a>
       </div>
-
       <div class="palette">
-        <p class="palette-q">Was möchten Sie betonen?</p>
+        <p>Was möchten Sie betonen?</p>
         <ul>
-          <li><a href="{{ '/leistungen/permanent-make-up/' | relative_url }}"><span class="swatch" style="--c:#6B5446"></span>Augenbrauen</a></li>
-          <li><a href="{{ '/leistungen/permanent-make-up/' | relative_url }}#lippen"><span class="swatch" style="--c:#B9706E"></span>Lippen</a></li>
-          <li><a href="{{ '/leistungen/permanent-make-up/' | relative_url }}#lidstrich"><span class="swatch" style="--c:#2D2230"></span>Lidstrich</a></li>
-          <li><a href="{{ '/leistungen/wimpernlifting/' | relative_url }}"><span class="swatch" style="--c:#4A3A3F"></span>Wimpern</a></li>
-          <li><a href="{{ '/leistungen/kosmetik-behandlungen/' | relative_url }}"><span class="swatch" style="--c:#E2BFB2"></span>Haut</a></li>
+          <li><a href="{{ '/leistungen/permanent-make-up/' | relative_url }}"><span class="swatch" style="--c:#7A5E4F"></span>Augenbrauen</a></li>
+          <li><a href="{{ '/leistungen/permanent-make-up/' | relative_url }}#lippen"><span class="swatch" style="--c:#C27C7E"></span>Lippen</a></li>
+          <li><a href="{{ '/leistungen/permanent-make-up/' | relative_url }}#lidstrich"><span class="swatch" style="--c:#3A2230"></span>Lidstrich</a></li>
+          <li><a href="{{ '/leistungen/wimpernlifting/' | relative_url }}"><span class="swatch" style="--c:#5A4249"></span>Wimpern</a></li>
+          <li><a href="{{ '/leistungen/kosmetik-behandlungen/' | relative_url }}"><span class="swatch" style="--c:#EBC7B9"></span>Haut</a></li>
         </ul>
       </div>
     </div>
     <div class="hero-media">
-      <div class="ph ph-arch"><span>Foto: Nataliya im Studio oder Nahaufnahme Augenbrauen</span></div>
+      <div class="arch-frame">
+        <div class="ph ph-arch"><span>Foto: Nataliya im Studio oder Nahaufnahme Augenbrauen</span></div>
+      </div>
+      <div class="float-card">
+        <strong>Kostenlose Hautdiagnose</strong>
+        Beim ersten Besuch schauen wir uns Ihre Haut in Ruhe an.
+      </div>
     </div>
   </div>
 </section>
 
-<section class="offers">
-  <div class="wrap offers-grid">
-    <div class="offer">
-      <h3>Kostenlose Hautdiagnose</h3>
-      <p>Wir schauen uns Ihre Haut an und empfehlen die passende Behandlung.</p>
-    </div>
-    <div class="offer">
-      <h3>Modell werden: 25 % Rabatt</h3>
-      <p>Auf jede Permanent-Make-up-Leistung inklusive Nacharbeit – gegen Vorher-Nachher-Fotos.</p>
-    </div>
-    <div class="offer">
-      <h3>Gutscheine ab 10 €</h3>
-      <p>Ein schönes Geschenk für Freundin, Mutter oder Kollegin.</p>
-    </div>
+<section class="ribbon">
+  <div class="wrap">
+    <ul class="ribbon-list">
+      <li><span><strong>25 % Rabatt</strong> für PMU-Modelle</span></li>
+      <li><span><strong>Gutscheine</strong> ab 10 €</span></li>
+      <li><span><strong>Hautdiagnose</strong> kostenlos</span></li>
+      <li><span><strong>GIGI</strong> Profi-Pflege für zu Hause</span></li>
+    </ul>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
     <div class="section-head">
-      <h2>Leistungen</h2>
+      <span class="script">Für Sie</span>
+      <h2>Unsere Leistungen</h2>
       <p class="lead">Jede Behandlung beginnt mit einem Gespräch über Ihre Wünsche und Ihren Hauttyp.</p>
     </div>
-    <div class="services">
-      <a class="service" href="{{ '/leistungen/permanent-make-up/' | relative_url }}">
-        <span class="swatch" style="--c:#6B5446"></span>
+    <div class="cards">
+      <a class="card" href="{{ '/leistungen/permanent-make-up/' | relative_url }}">
+        <div class="ph"><span>Foto: PMU Augenbrauen</span></div>
         <h3>Permanent Make-up</h3>
-        <p>Augenbrauen, Lidstrich, Wimpernkranz und Lippen – wasserfest und typgerecht.</p>
-        <span class="more">ab 250 €</span>
+        <p>Augenbrauen, Lidstrich und Lippen – morgens aufwachen und schon schön sein.</p>
+        <span class="price">ab 250 €</span>
       </a>
-      <a class="service" href="{{ '/leistungen/kosmetik-behandlungen/' | relative_url }}">
-        <span class="swatch" style="--c:#E2BFB2"></span>
+      <a class="card" href="{{ '/leistungen/kosmetik-behandlungen/' | relative_url }}">
+        <div class="ph"><span>Foto: Gesichtsbehandlung</span></div>
         <h3>Kosmetik</h3>
-        <p>Gesichtsbehandlungen, Micro-Needling, Carboxytherapie und Massagen.</p>
-        <span class="more">ab 70 €</span>
+        <p>Gesichtsbehandlungen, Micro-Needling und Massagen für strahlende Haut.</p>
+        <span class="price">ab 70 €</span>
       </a>
-      <a class="service" href="{{ '/leistungen/augenbrauenlifting/' | relative_url }}">
-        <span class="swatch" style="--c:#8A6F5E"></span>
+      <a class="card" href="{{ '/leistungen/augenbrauenlifting/' | relative_url }}">
+        <div class="ph"><span>Foto: Augenbrauenlifting</span></div>
         <h3>Augenbrauenlifting</h3>
-        <p>Gepflegte, geformte Brauen in etwa 30 Minuten, ohne Ausfallzeit.</p>
-        <span class="more">mehr erfahren</span>
+        <p>Gepflegte, geformte Brauen in etwa 30 Minuten.</p>
+        <span class="price">mehr erfahren</span>
       </a>
-      <a class="service" href="{{ '/leistungen/wimpernlifting/' | relative_url }}">
-        <span class="swatch" style="--c:#4A3A3F"></span>
+      <a class="card" href="{{ '/leistungen/wimpernlifting/' | relative_url }}">
+        <div class="ph"><span>Foto: Wimpernlifting</span></div>
         <h3>Wimpern</h3>
         <p>Lifting, Laminierung und Verlängerung für einen offenen Blick.</p>
-        <span class="more">ab 50 €</span>
+        <span class="price">ab 50 €</span>
       </a>
     </div>
   </div>
 </section>
 
-<section class="section section-dark">
+<section class="section section-blush">
   <div class="wrap">
-    <div class="section-head">
+    <div class="section-head center">
+      <span class="script">Ihr Moment der Ruhe</span>
       <h2>Gesichtsbehandlungen</h2>
-      <p class="lead" style="color:rgba(243,241,242,.75)">Drei Pakete, abgestimmt auf Ihren Hauttyp. Für den ersten Besuch empfehlen wir die Basis-Behandlung.</p>
+      <p class="lead">Drei Rituale, abgestimmt auf Ihre Haut. Für den ersten Besuch empfehlen wir die Basis-Behandlung.</p>
     </div>
     <div class="packages">
       {% for paket in site.data.pakete %}
       <div class="package">
         <h3>{{ paket.name }}</h3>
         <p class="price">{{ paket.preis }}</p>
-        <p class="meta">{{ paket.dauer }}. {{ paket.fuer }}</p>
+        <p class="meta">{{ paket.dauer }}<br>{{ paket.fuer }}</p>
         <ul>
           {% for schritt in paket.schritte %}<li>{{ schritt }}</li>{% endfor %}
         </ul>
-        <a class="btn btn-outline-light btn-small" href="https://wa.me/{{ site.whatsapp }}?text=Hallo,%20ich%20m%C3%B6chte%20einen%20Termin%20f%C3%BCr%20die%20{{ paket.name }}-Behandlung.">{{ paket.name }} buchen</a>
+        <a class="btn btn-small" href="https://wa.me/{{ site.whatsapp }}?text=Hallo,%20ich%20m%C3%B6chte%20einen%20Termin%20f%C3%BCr%20die%20{{ paket.name }}-Behandlung.">{{ paket.name }} buchen</a>
       </div>
       {% endfor %}
     </div>
@@ -107,26 +110,30 @@ description: "Permanent Make-up, Kosmetik, Augenbrauen- und Wimpernlifting bei N
 <section class="section">
   <div class="wrap">
     <div class="section-head">
-      <h2>So läuft Permanent Make-up ab</h2>
+      <span class="script">Schritt für Schritt</span>
+      <h2>So entsteht Ihr Permanent Make-up</h2>
       <p class="lead">Rund zwei Stunden, in denen nichts dem Zufall überlassen wird.</p>
     </div>
     <ol class="steps">
       <li><h3>Beratung</h3><p>Wir besprechen ausführlich Ihre Wünsche und Ihren Typ.</p></li>
       <li><h3>Farbwahl</h3><p>Die Pigmentfarbe wählen wir gemeinsam aus.</p></li>
       <li><h3>Vorzeichnen</h3><p>Die Form wird vorgezeichnet, bis sie Ihnen gefällt.</p></li>
-      <li><h3>Behandlung</h3><p>Mit steriler Nadel werden die Pigmente in die obere Hautschicht eingebracht.</p></li>
+      <li><h3>Behandlung</h3><p>Mit steriler Nadel werden die Pigmente sanft in die obere Hautschicht eingebracht.</p></li>
     </ol>
   </div>
 </section>
 
-<section class="section section-white">
+<section class="section section-blush">
   <div class="wrap split">
-    <div class="ph ph-portrait"><span>Foto: Porträt Nataliya Nebova</span></div>
+    <div class="arch-frame">
+      <div class="ph ph-arch"><span>Foto: Porträt Nataliya Nebova</span></div>
+    </div>
     <div>
       <h2>Ihr Vertrauen steht an erster Stelle</h2>
       <p>Schönheit ist ein Geschenk der Natur, das gepflegt werden will. Deshalb nehmen wir uns Zeit für ein persönliches Gespräch und richten jede Behandlung nach Ihren individuellen Bedürfnissen aus.</p>
       <p>Unser Wissen halten wir mit Seminaren und Kursen an namhaften Kosmetikschulen in Europa aktuell.</p>
-      <div class="actions"><a class="btn btn-ghost" href="{{ '/ueber-uns/' | relative_url }}">Über uns</a></div>
+      <p class="signature">Natali</p>
+      <div class="actions"><a class="btn btn-soft" href="{{ '/ueber-uns/' | relative_url }}">Mehr über uns</a></div>
     </div>
   </div>
 </section>
@@ -134,29 +141,27 @@ description: "Permanent Make-up, Kosmetik, Augenbrauen- und Wimpernlifting bei N
 <section class="section">
   <div class="wrap">
     <div class="section-head">
-      <h2>Das Studio</h2>
+      <span class="script">Willkommen</span>
+      <h2>Unser Studio</h2>
       <p class="lead">{{ site.strasse }}, {{ site.plz_ort }}</p>
     </div>
     <div class="gallery">
-      <div class="ph"><span>Studio 1 (großes Bild)</span></div>
+      <div class="ph"><span>Studio 1</span></div>
       <div class="ph"><span>Studio 2</span></div>
       <div class="ph"><span>Studio 3</span></div>
       <div class="ph"><span>Studio 4</span></div>
       <div class="ph"><span>Studio 5</span></div>
-      <div class="ph"><span>Studio 6</span></div>
     </div>
   </div>
 </section>
 
 <section class="section-tight">
   <div class="wrap">
-    <div class="section-head">
-      <h2>Was Kundinnen sagen</h2>
-    </div>
     <div class="reviews-note">
       <!-- PLATZHALTER: Hier echte Bewertungen einfügen (z. B. aus Google), jeweils mit Vorname und Erlaubnis der Kundin. -->
+      <h2>Was Kundinnen sagen</h2>
       <p>Hier kommen ausgewählte Bewertungen unserer Kundinnen hin.</p>
-      <a class="btn btn-ghost btn-small" href="{{ site.maps }}">Bewertungen bei Google lesen</a>
+      <a class="btn btn-soft btn-small" href="{{ site.maps }}">Bewertungen bei Google lesen</a>
     </div>
   </div>
 </section>

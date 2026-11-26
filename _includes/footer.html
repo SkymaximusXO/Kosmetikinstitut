@@ -1,20 +1,21 @@
 <section class="booking">
-  <div class="wrap booking-inner">
-    <div>
+  <div class="wrap">
+    <div class="booking-panel">
+      <span class="script">Gönnen Sie sich eine Auszeit</span>
       <h2>Termin vereinbaren</h2>
       <p>Schreiben Sie uns per WhatsApp oder rufen Sie an. Wir melden uns schnell mit einem passenden Termin.</p>
-    </div>
-    <div class="booking-actions">
-      <a class="btn btn-light" href="https://wa.me/{{ site.whatsapp }}">WhatsApp schreiben</a>
-      <a class="btn btn-outline-light" href="tel:{{ site.telefon_link }}">{{ site.telefon }} anrufen</a>
+      <div class="actions">
+        <a class="btn" href="https://wa.me/{{ site.whatsapp }}">{% include wa-icon.html %}WhatsApp schreiben</a>
+        <a class="btn btn-soft" href="tel:{{ site.telefon_link }}">{{ site.telefon }}</a>
+      </div>
     </div>
   </div>
 </section>
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div>
-      <p class="footer-brand">N. Nebova</p>
-      <p>Kosmetikinstitut für Permanent Make-up und Kosmetik</p>
+      <p class="footer-brand">Natali</p>
+      <p>Kosmetikinstitut N. Nebova<br>Permanent Make-up und Kosmetik</p>
     </div>
     <address>
       {{ site.strasse }}<br>
@@ -33,6 +34,9 @@
   </div>
   <div class="wrap footer-legal">
     <span>© <span data-year>2026</span> Kosmetikinstitut N. Nebova</span>
-    <span><a href="{{ '/impressum/' | relative_url }}">Impressum</a> <a href="{{ '/datenschutz/' | relative_url }}">Datenschutz</a></span>
+    <span><a href="{{ '/impressum/' | relative_url }}">Impressum</a><a href="{{ '/datenschutz/' | relative_url }}">Datenschutz</a></span>
   </div>
 </footer>
+<div class="mobile-cta">
+  <a class="btn" href="https://wa.me/{{ site.whatsapp }}">{% include wa-icon.html %}Termin per WhatsApp</a>
+</div>
