@@ -7,7 +7,7 @@
 - id: permanent-make-up
   titel: Permanent Make-up
   farbe: "#6B5446"
-  hinweis: "Nacharbeit innerhalb von 1 Monat: 50 €. Auffrischung innerhalb eines Jahres: 150 €. Ab dem 2. Jahr gilt der volle Preis. Modelle erhalten 25 % Rabatt auf jede PMU-Leistung inklusive Nacharbeit."
+  hinweis: "Nacharbeit innerhalb von 1 Monat: 50 €. Auffrischung innerhalb eines Jahres: 150 €. Ab dem 2. Jahr gilt der volle Preis."
   leistungen:
     - name: Augenbrauen Schattierung (Pudertechnik)
       preis: "330 €"

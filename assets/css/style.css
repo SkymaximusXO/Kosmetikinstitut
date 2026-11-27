@@ -152,16 +152,9 @@ p { margin: 0 0 1em; max-width: 62ch; }
 .hero h1 { margin-bottom: .4em; }
 .hero .lead { max-width: 34rem; color: var(--beere); opacity: .8; }
 .hero-media { position: relative; max-width: 460px; justify-self: end; width: 100%; }
-.float-card {
-  position: absolute; left: -2.5rem; bottom: 2.5rem; max-width: 15rem;
-  background: rgba(255,255,255,.78); backdrop-filter: blur(12px);
-  border-radius: 20px; padding: 1rem 1.2rem; box-shadow: var(--schatten); font-size: .95rem; line-height: 1.45;
-}
-.float-card strong { display: block; font-family: var(--serif); font-weight: 400; font-size: 1.2rem; margin-bottom: .2rem; }
 @media (max-width: 860px) {
   .hero-grid { grid-template-columns: 1fr; }
   .hero-media { justify-self: center; max-width: 340px; margin-top: 1rem; }
-  .float-card { left: -1rem; bottom: 1.5rem; }
 }
 
 /* ---------- Farbpalette (schnelle Wahl) ---------- */
@@ -177,13 +170,6 @@ p { margin: 0 0 1em; max-width: 62ch; }
 .palette a:hover { background: #fff; transform: translateY(-2px); }
 .swatch { width: 26px; aspect-ratio: 1; border-radius: 50%; background: var(--c); box-shadow: inset 0 -4px 6px rgba(0,0,0,.18), inset 0 3px 5px rgba(255,255,255,.35); flex: none; }
 .dot { display: inline-block; width: .7em; height: .7em; border-radius: 50%; background: var(--c); vertical-align: .08em; margin-right: .5em; }
-
-/* ---------- Angebote-Band ---------- */
-.ribbon { padding-block: 1.6rem; background: var(--beere); color: var(--perle); }
-.ribbon-list { list-style: none; margin: 0; padding: 0; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem 2rem; }
-.ribbon-list li { display: flex; align-items: center; gap: .75rem; font-size: 1rem; }
-.ribbon-list li::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: linear-gradient(135deg, #fff, var(--champagner)); box-shadow: 0 0 12px var(--champagner); flex: none; }
-.ribbon-list strong { font-family: var(--serif); font-weight: 400; font-size: 1.15rem; }
 
 /* ---------- Leistungs-Karten ---------- */
 .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
