@@ -69,12 +69,10 @@
       preis: "ab 40 €"
     - name: "Gesichtsmassage: Bagua mit Edelsteinen"
       preis: "ab 15 €"
-    - name: Sauerstoff
-      preis: "ab 30 €"
     - name: Wax Oberlippe
-      preis: "8 €"
-    - name: Wax Kinn
       preis: "10 €"
+    - name: Wax Kinn
+      preis: "12 €"
     - name: Wax Wangen
       preis: "15 €"
 
