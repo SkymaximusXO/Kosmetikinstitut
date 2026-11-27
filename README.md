@@ -40,13 +40,18 @@ GitHub собирает сайт сам после каждого коммита
 
 ## Перенос домена kosmetik-natali.de
 
-1. В `_config.yml` поменять `url` на `https://www.kosmetik-natali.de` и `baseurl` на `""`.
-2. **Settings → Pages → Custom domain**: `www.kosmetik-natali.de`, потом включить **Enforce HTTPS**.
-3. У регистратора домена:
-   - `A`-записи для `@`: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+Домен и почта сейчас у **one.com** (NS: ns01/ns02.one.com, почта mx1–mx4…one.com).
+
+1. В `_config.yml`: `url: "https://www.kosmetik-natali.de"` и `baseurl: ""`, добавить файл `CNAME` с текстом `www.kosmetik-natali.de`.
+2. **Settings → Pages → Custom domain**: `www.kosmetik-natali.de`, после проверки DNS включить **Enforce HTTPS**.
+3. В one.com → DNS-Einstellungen:
+   - `A`-записи для `@` (без www): `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
    - `CNAME` для `www`: `skymaximusxo.github.io`
-   - **MX-записи почты не трогать**, иначе перестанет работать info@kosmetik-natali.de.
-4. Адреса страниц такие же, как на старом сайте, поэтому Google просто продолжит их индексировать. Для ускорения: Google Search Console → добавить домен → отправить `sitemap.xml`.
+   - **MX-записи не трогать**, иначе перестанет работать info@kosmetik-natali.de.
+4. Google Search Console → домен → отправить `https://www.kosmetik-natali.de/sitemap.xml`.
+5. Только после этого уменьшить/отменить хостинг у one.com — **домен и почту оставить**.
+
+Все старые адреса (включая `/testimonial/…` и `/cookie-richtlinie-eu/`) ведут на новые страницы.
 
 ## Форма обратной связи
 

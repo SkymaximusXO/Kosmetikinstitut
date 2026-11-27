@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Weiterleitung – {{ site.title }}</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="{{ page.redirect_to | absolute_url }}">
+  <meta http-equiv="refresh" content="0; url={{ page.redirect_to | relative_url }}">
+  <script>location.replace("{{ page.redirect_to | relative_url }}");</script>
+</head>
+<body>
+  <p>Diese Seite ist umgezogen: <a href="{{ page.redirect_to | relative_url }}">weiter</a>.</p>
+</body>
+</html>

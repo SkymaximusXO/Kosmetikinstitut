@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% if page.title %}{{ page.title }} – {% endif %}{{ site.title }}</title>
+  <title>{% if page.seo_title %}{{ page.seo_title }}{% elsif page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
   <meta name="description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
-  <meta property="og:title" content="{% if page.title %}{{ page.title }} – {% endif %}{{ site.title }}">
+  <meta property="og:title" content="{% if page.seo_title %}{{ page.seo_title }}{% elsif page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}">
   <meta property="og:description" content="{% if page.description %}{{ page.description }}{% else %}{{ site.description }}{% endif %}">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_DE">
@@ -19,7 +19,11 @@
   {
     "@context": "https://schema.org",
     "@type": "BeautySalon",
-    "name": "{{ site.title }}",
+    "name": "Kosmetikinstitut N. Nebova",
+    "alternateName": "Kosmetikinstitut Natali",
+    "image": "{{ '/assets/img/natali-portrait-2026.webp' | absolute_url }}",
+    "areaServed": ["Bergisch Gladbach", "Köln", "Leverkusen"],
+    "sameAs": ["{{ site.instagram }}", "{{ site.facebook }}"],
     "telephone": "{{ site.telefon_link }}",
     "email": "{{ site.email }}",
     "url": "{{ '/' | absolute_url }}",
