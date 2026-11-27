@@ -85,7 +85,7 @@ p { margin: 0 0 1em; max-width: 62ch; }
 /* ---------- Header ---------- */
 .site-header { position: sticky; top: 0; z-index: 30; transition: background .3s, box-shadow .3s; }
 .site-header.scrolled { background: rgba(252, 247, 245, .85); backdrop-filter: blur(14px); box-shadow: 0 1px 0 var(--linie); }
-.header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 84px; gap: 1rem; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 100px; gap: 1rem; }
 .brand { text-decoration: none; color: var(--beere); display: flex; flex-direction: column; line-height: 1; }
 .brand-name { font-family: var(--script); font-size: 2.6rem; color: var(--beere); line-height: .9; }
 .brand-sub { font-size: .8rem; color: var(--text2); margin-top: .15rem; letter-spacing: .04em; }
@@ -136,7 +136,7 @@ p { margin: 0 0 1em; max-width: 62ch; }
 }
 
 /* ---------- Hero mit Perlmutt-Schimmer ---------- */
-.hero { position: relative; isolation: isolate; margin-top: -84px; padding: calc(84px + clamp(2rem, 6vw, 4.5rem)) 0 clamp(4rem, 9vw, 7rem); overflow: hidden; }
+.hero { position: relative; isolation: isolate; margin-top: -100px; padding: calc(100px + clamp(2rem, 6vw, 4.5rem)) 0 clamp(4rem, 9vw, 7rem); overflow: hidden; }
 .shimmer { position: absolute; inset: 0; z-index: -1; overflow: hidden; background: var(--perle); }
 .shimmer i { position: absolute; border-radius: 50%; filter: blur(60px); opacity: .85; animation: drift 22s ease-in-out infinite alternate; }
 .shimmer i:nth-child(1) { width: 55vmax; height: 55vmax; left: -15vmax; top: -20vmax; background: var(--rosenquarz); }
@@ -263,7 +263,7 @@ p { margin: 0 0 1em; max-width: 62ch; }
 .reviews-note p { margin-inline: auto; color: var(--text2); }
 
 /* ---------- Unterseiten-Kopf ---------- */
-.page-head { position: relative; isolation: isolate; margin-top: -84px; padding: calc(84px + clamp(2.5rem, 6vw, 4.5rem)) 0 clamp(2.5rem, 6vw, 4.5rem); overflow: hidden; }
+.page-head { position: relative; isolation: isolate; margin-top: -100px; padding: calc(100px + clamp(2.5rem, 6vw, 4.5rem)) 0 clamp(2.5rem, 6vw, 4.5rem); overflow: hidden; }
 .page-head .crumb { font-size: .95rem; margin-bottom: .75rem; }
 .page-head .crumb a { color: var(--text2); }
 .page-head .split .ph-arch, .page-head .split .ph-square, .page-head .split .ph-portrait { max-width: 400px; width: 100%; justify-self: end; }
@@ -372,3 +372,8 @@ form .btn { margin-top: 1.25rem; cursor: pointer; }
 .product-list img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; margin-bottom: 1rem; }
 .studio-video { width: 100%; max-width: 960px; display: block; border-radius: var(--r); box-shadow: var(--schatten); background: var(--beere); aspect-ratio: 16 / 9; }
 .certs .ph { background: #fff; }
+
+/* ---------- Original-Logo ---------- */
+.brand img { height: 84px; width: auto; }
+.footer-logo { height: 110px; width: auto; margin-bottom: .75rem; }
+@media (max-width: 520px) { .brand img { height: 76px; } }
