@@ -1,6 +1,6 @@
 ---
 layout: default
-description: "Permanent Make-up, Kosmetik, Augenbrauen- und Wimpernlifting bei Nataliya Nebova in Bergisch Gladbach. Termine per WhatsApp oder Telefon."
+description: "Permanent Make-up für Augenbrauen, Lidstrich und Lippen sowie Gesichtsbehandlungen bei Nataliya Nebova in Bergisch Gladbach. Termine per WhatsApp oder Telefon."
 ---
 
 <section class="hero">
@@ -9,7 +9,7 @@ description: "Permanent Make-up, Kosmetik, Augenbrauen- und Wimpernlifting bei N
     <div>
       <span class="script">Willkommen bei Natali</span>
       <h1>Schönheit, die man erst auf den zweiten Blick bemerkt</h1>
-      <p class="lead">Permanent Make-up, Gesichtsbehandlungen und Lifting für Brauen und Wimpern. Persönlich, ruhig und mit viel Zeit für Sie – in Bergisch Gladbach.</p>
+      <p class="lead">Permanent Make-up für Augenbrauen, Lidstrich und Lippen sowie Gesichtsbehandlungen. Persönlich, ruhig und mit viel Zeit für Sie – in Bergisch Gladbach.</p>
       <div class="actions">
         <a class="btn" href="https://wa.me/{{ site.whatsapp }}">{% include wa-icon.html %}Termin per WhatsApp</a>
         <a class="btn btn-soft" href="{{ '/preise/' | relative_url }}">Preise ansehen</a>
@@ -17,10 +17,9 @@ description: "Permanent Make-up, Kosmetik, Augenbrauen- und Wimpernlifting bei N
       <div class="palette">
         <p>Was möchten Sie betonen?</p>
         <ul>
-          <li><a href="{{ '/leistungen/permanent-make-up/' | relative_url }}"><span class="swatch" style="--c:#7A5E4F"></span>Augenbrauen</a></li>
-          <li><a href="{{ '/leistungen/permanent-make-up/' | relative_url }}#lippen"><span class="swatch" style="--c:#C27C7E"></span>Lippen</a></li>
+          <li><a href="{{ '/leistungen/permanent-make-up/' | relative_url }}#augenbrauen"><span class="swatch" style="--c:#7A5E4F"></span>Augenbrauen</a></li>
           <li><a href="{{ '/leistungen/permanent-make-up/' | relative_url }}#lidstrich"><span class="swatch" style="--c:#3A2230"></span>Lidstrich</a></li>
-          <li><a href="{{ '/leistungen/wimpernlifting/' | relative_url }}"><span class="swatch" style="--c:#5A4249"></span>Wimpern</a></li>
+          <li><a href="{{ '/leistungen/permanent-make-up/' | relative_url }}#lippen"><span class="swatch" style="--c:#C27C7E"></span>Lippen</a></li>
           <li><a href="{{ '/leistungen/kosmetik-behandlungen/' | relative_url }}"><span class="swatch" style="--c:#EBC7B9"></span>Haut</a></li>
         </ul>
       </div>
@@ -40,32 +39,7 @@ description: "Permanent Make-up, Kosmetik, Augenbrauen- und Wimpernlifting bei N
       <h2>Unsere Leistungen</h2>
       <p class="lead">Jede Behandlung beginnt mit einem Gespräch über Ihre Wünsche und Ihren Hauttyp.</p>
     </div>
-    <div class="cards">
-      <a class="card" href="{{ '/leistungen/permanent-make-up/' | relative_url }}">
-        <div class="ph"><img src="{{ '/assets/img/arbeit-brauen-lidstrich.webp' | relative_url }}" alt="Permanent Make-up: Augenbrauen und Lidstrich" loading="lazy"></div>
-        <h3>Permanent Make-up</h3>
-        <p>Augenbrauen, Lidstrich und Lippen – morgens aufwachen und schon schön sein.</p>
-        <span class="price">ab 250 €</span>
-      </a>
-      <a class="card" href="{{ '/leistungen/kosmetik-behandlungen/' | relative_url }}">
-        <div class="ph"><img src="{{ '/assets/img/gesichtsbehandlung-spiegel.webp' | relative_url }}" alt="Gesichtsmassage während einer Kosmetikbehandlung" loading="lazy" style="object-position:30% center"></div>
-        <h3>Kosmetik</h3>
-        <p>Gesichtsbehandlungen, Micro-Needling und Massagen für strahlende Haut.</p>
-        <span class="price">ab 70 €</span>
-      </a>
-      <a class="card" href="{{ '/leistungen/augenbrauenlifting/' | relative_url }}">
-        <div class="ph"><img src="{{ '/assets/img/arbeit-brauen.webp' | relative_url }}" alt="Gepflegte, geformte Augenbrauen" loading="lazy"></div>
-        <h3>Augenbrauenlifting</h3>
-        <p>Gepflegte, geformte Brauen in etwa 30 Minuten.</p>
-        <span class="price">mehr erfahren</span>
-      </a>
-      <a class="card" href="{{ '/leistungen/wimpernlifting/' | relative_url }}">
-        <div class="ph"><img src="{{ '/assets/img/arbeit-lidstrich-blau.webp' | relative_url }}" alt="Auge mit dichten, geschwungenen Wimpern" loading="lazy"></div>
-        <h3>Wimpern</h3>
-        <p>Lifting, Laminierung und Verlängerung für einen offenen Blick.</p>
-        <span class="price">ab 50 €</span>
-      </a>
-    </div>
+    {% include leistungen-karten.html %}
   </div>
 </section>
 

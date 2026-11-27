@@ -366,3 +366,19 @@ form .btn { margin-top: 1.25rem; cursor: pointer; }
 
 /* Menü offen: Header darf keinen backdrop-filter haben, sonst wird das Vollbild-Menü auf die Header-Höhe begrenzt */
 .site-header.menu-open { -webkit-backdrop-filter: none; backdrop-filter: none; background: transparent; box-shadow: none; }
+
+/* ---------- PMU-Bereiche mit Foto ---------- */
+.card .tag { position: absolute; left: 12px; bottom: 12px; z-index: 1; background: rgba(255,255,255,.88); backdrop-filter: blur(6px); color: var(--malve); font-size: .82rem; font-weight: 500; padding: .3em .8em; border-radius: 999px; }
+.card .tag-soft { color: var(--beere); }
+.pmu-zones { display: grid; gap: clamp(2.5rem, 6vw, 4.5rem); margin-block: 3rem; }
+.pmu-zone { display: grid; grid-template-columns: minmax(220px, 340px) 1fr; gap: clamp(1.75rem, 5vw, 4rem); align-items: center; scroll-margin-top: 110px; }
+.pmu-zone:nth-child(even) { grid-template-columns: 1fr minmax(220px, 340px); }
+.pmu-zone:nth-child(even) > .ph { order: 2; }
+.pmu-zone h2 { font-size: clamp(1.8rem, 3vw, 2.3rem); }
+.price-mini { list-style: none; margin: 0; padding: 0; max-width: 28rem; }
+.price-mini li { display: flex; justify-content: space-between; gap: 1rem; padding: .55rem 0; border-top: 1px solid var(--linie); }
+.price-mini li span:last-child { font-family: var(--serif); color: var(--malve); white-space: nowrap; }
+@media (max-width: 760px) {
+  .pmu-zone, .pmu-zone:nth-child(even) { grid-template-columns: 1fr; }
+  .pmu-zone > .ph, .pmu-zone:nth-child(even) > .ph { order: 0; max-width: 300px; }
+}

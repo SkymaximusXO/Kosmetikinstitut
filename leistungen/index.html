@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Leistungen
-description: "Permanent Make-up, Kosmetik-Behandlungen, Augenbrauenlifting und Wimpern im Kosmetikinstitut N. Nebova in Bergisch Gladbach."
+description: "Permanent Make-up für Augenbrauen, Lidstrich und Lippen sowie Kosmetik-Behandlungen im Kosmetikinstitut N. Nebova in Bergisch Gladbach."
 ---
 
 <header class="page-head">
@@ -14,31 +14,6 @@ description: "Permanent Make-up, Kosmetik-Behandlungen, Augenbrauenlifting und W
 
 <section class="section" style="padding-top:0">
   <div class="wrap">
-    <div class="cards">
-      <a class="card" href="{{ '/leistungen/permanent-make-up/' | relative_url }}">
-        <div class="ph"><img src="{{ '/assets/img/arbeit-brauen-lidstrich.webp' | relative_url }}" alt="Permanent Make-up: Augenbrauen und Lidstrich" loading="lazy"></div>
-        <h3>Permanent Make-up</h3>
-        <p>Augenbrauen, Lidstrich und Lippen – morgens aufwachen und schon schön sein.</p>
-        <span class="price">ab 250 €</span>
-      </a>
-      <a class="card" href="{{ '/leistungen/kosmetik-behandlungen/' | relative_url }}">
-        <div class="ph"><img src="{{ '/assets/img/gesichtsbehandlung-spiegel.webp' | relative_url }}" alt="Gesichtsmassage während einer Kosmetikbehandlung" loading="lazy" style="object-position:30% center"></div>
-        <h3>Kosmetik</h3>
-        <p>Gesichtsbehandlungen, Micro-Needling und Massagen für strahlende Haut.</p>
-        <span class="price">ab 70 €</span>
-      </a>
-      <a class="card" href="{{ '/leistungen/augenbrauenlifting/' | relative_url }}">
-        <div class="ph"><img src="{{ '/assets/img/arbeit-brauen.webp' | relative_url }}" alt="Gepflegte, geformte Augenbrauen" loading="lazy"></div>
-        <h3>Augenbrauenlifting</h3>
-        <p>Gepflegte, geformte Brauen in etwa 30 Minuten.</p>
-        <span class="price">mehr erfahren</span>
-      </a>
-      <a class="card" href="{{ '/leistungen/wimpernlifting/' | relative_url }}">
-        <div class="ph"><img src="{{ '/assets/img/arbeit-lidstrich-blau.webp' | relative_url }}" alt="Auge mit dichten, geschwungenen Wimpern" loading="lazy"></div>
-        <h3>Wimpern</h3>
-        <p>Lifting, Laminierung und Verlängerung für einen offenen Blick.</p>
-        <span class="price">ab 50 €</span>
-      </a>
-    </div>
+    {% include leistungen-karten.html %}
   </div>
 </section>

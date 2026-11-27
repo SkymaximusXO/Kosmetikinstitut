@@ -78,24 +78,10 @@
     - name: Wax Wangen
       preis: "15 €"
 
-- id: wimpern
-  titel: Wimpern & Augenbrauen
-  farbe: "#4A3A3F"
+- id: augenbrauen
+  titel: Augenbrauen
+  farbe: "#7A5E4F"
   leistungen:
-    - name: Wimpernverlängerung
-      preis: "60–120 €"
-    - name: Auffüllen nach 2 Wochen
-      preis: "50 €"
-    - name: Auffüllen nach 3 Wochen
-      preis: "60 €"
-    - name: Wimpernlaminierung
-      preis: "50 €"
-    - name: Wimpernlifting
-      preis: "auf Anfrage"
-    - name: Augenbrauenlifting
-      preis: "auf Anfrage"
-    - name: Wimpern färben
-      preis: "12 €"
     - name: Augenbrauen färben
       preis: "10 €"
     - name: Augenbrauen Henna (längere Haltbarkeit)
