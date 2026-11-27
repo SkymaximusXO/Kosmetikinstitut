@@ -382,3 +382,7 @@ form .btn { margin-top: 1.25rem; cursor: pointer; }
   .pmu-zone, .pmu-zone:nth-child(even) { grid-template-columns: 1fr; }
   .pmu-zone > .ph, .pmu-zone:nth-child(even) > .ph { order: 0; max-width: 300px; }
 }
+
+/* Galerie mit nur 4 Bildern: letztes Bild füllt die Reihe */
+.gallery .ph:nth-child(4):last-child { grid-column: span 7; aspect-ratio: 7 / 3; border-radius: var(--r); }
+@media (max-width: 760px) { .gallery .ph:nth-child(4):last-child { grid-column: span 2; aspect-ratio: 4 / 3; } }
