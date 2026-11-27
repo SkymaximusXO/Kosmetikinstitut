@@ -377,3 +377,6 @@ form .btn { margin-top: 1.25rem; cursor: pointer; }
 .brand img { height: 84px; width: auto; }
 .footer-logo { height: 110px; width: auto; margin-bottom: .75rem; }
 @media (max-width: 520px) { .brand img { height: 76px; } }
+
+/* Menü offen: Header darf keinen backdrop-filter haben, sonst wird das Vollbild-Menü auf die Header-Höhe begrenzt */
+.site-header.menu-open { -webkit-backdrop-filter: none; backdrop-filter: none; background: transparent; box-shadow: none; }

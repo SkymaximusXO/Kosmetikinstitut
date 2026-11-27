@@ -2,12 +2,16 @@
 const toggle = document.querySelector('.nav-toggle');
 const nav = document.getElementById('hauptnav');
 if (toggle && nav) {
-  toggle.addEventListener('click', () => {
-    const open = nav.classList.toggle('open');
+  const setMenu = (open) => {
+    nav.classList.toggle('open', open);
+    document.querySelector('.site-header').classList.toggle('menu-open', open);
     toggle.setAttribute('aria-expanded', open);
     toggle.textContent = open ? 'Schließen' : 'Menü';
     document.body.style.overflow = open ? 'hidden' : '';
-  });
+  };
+  toggle.addEventListener('click', () => setMenu(!nav.classList.contains('open')));
+  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
 }
 
 // Header bekommt beim Scrollen einen Hintergrund, WhatsApp-Leiste erscheint auf dem Handy
