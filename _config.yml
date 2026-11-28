@@ -6,8 +6,8 @@ description: "Permanent Make-up für Augenbrauen, Lidstrich und Lippen sowie Kos
 lang: de
 
 # Solange die Seite unter skymaximusxo.github.io/Kosmetikinstitut läuft:
-url: "https://skymaximusxo.github.io"
-baseurl: "/Kosmetikinstitut"
+url: "https://www.kosmetik-natali.de"
+baseurl: ""
 # Nach dem Umzug der Domain diese zwei Zeilen ersetzen durch:
 # url: "https://www.kosmetik-natali.de"
 # baseurl: ""
