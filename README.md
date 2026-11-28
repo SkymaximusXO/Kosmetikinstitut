@@ -47,16 +47,16 @@ GitHub собирает сайт сам после каждого коммита
 3. В one.com → DNS-Einstellungen:
    - `A`-записи для `@` (без www): `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
    - `CNAME` для `www`: `skymaximusxo.github.io`
-   - **MX-записи не трогать**, иначе перестанет работать info@kosmetik-natali.de.
+   - Почты на домене больше нет (контакт: ntl.nebova@gmail.com), MX-записи не нужны.
 4. Google Search Console → домен → отправить `https://www.kosmetik-natali.de/sitemap.xml`.
-5. Только после этого уменьшить/отменить хостинг у one.com — **домен и почту оставить**.
+5. Только после этого подтвердить у one.com переход на «Reines Domainhosting» (домен остаётся, хостинг и почта отключаются).
 
 Все старые адреса (включая `/testimonial/…` и `/cookie-richtlinie-eu/`) ведут на новые страницы.
 
 ## Форма обратной связи
 
 Сейчас формы нет: связь через WhatsApp, телефон и e-mail. Чтобы включить форму, нужно
-зарегистрироваться на [formspree.io](https://formspree.io), создать форму на info@kosmetik-natali.de и вписать её ID в `formspree_id` в `_config.yml`.
+зарегистрироваться на [formspree.io](https://formspree.io), создать форму на ntl.nebova@gmail.com и вписать её ID в `formspree_id` в `_config.yml`.
 Форма появится на странице «Kontakt», а в Datenschutz автоматически добавится абзац про Formspree.
 
 ## Локальный просмотр (необязательно)
