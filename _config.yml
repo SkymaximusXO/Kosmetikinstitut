@@ -5,12 +5,9 @@ title: "Kosmetikinstitut Natali"
 description: "Permanent Make-up für Augenbrauen, Lidstrich und Lippen sowie Kosmetik in Bergisch Gladbach."
 lang: de
 
-# Solange die Seite unter skymaximusxo.github.io/Kosmetikinstitut läuft:
+# Live-Domain (GitHub Pages, Datei CNAME):
 url: "https://www.kosmetik-natali.de"
 baseurl: ""
-# Nach dem Umzug der Domain diese zwei Zeilen ersetzen durch:
-# url: "https://www.kosmetik-natali.de"
-# baseurl: ""
 
 # Kontaktdaten (werden überall auf der Seite verwendet)
 inhaberin: "Nataliya Nebova"
