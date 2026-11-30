@@ -37,9 +37,11 @@ description: "Kosmetikinstitut N. Nebova in Bergisch Gladbach: persönliche Bera
 <section class="section section-blush">
   <div class="wrap">
     <div class="section-head"><span class="script">Ein Blick hinein</span><h2>Das Studio im Video</h2></div>
-    <video class="studio-video" controls playsinline preload="none" poster="{{ '/assets/img/studio-video-poster.webp' | relative_url }}">
-      <source src="{{ '/assets/video/studio.mp4' | relative_url }}" type="video/mp4">
-    </video>
+    <div class="video-frame">
+      <video controls playsinline preload="metadata" poster="{{ '/assets/img/studio-video-poster.jpg' | relative_url }}">
+        <source src="{{ '/assets/video/studio.mp4' | relative_url }}#t=0.1" type="video/mp4">
+      </video>
+    </div>
   </div>
 </section>
 

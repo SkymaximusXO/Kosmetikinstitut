@@ -356,7 +356,8 @@ form .btn { margin-top: 1.25rem; cursor: pointer; }
 
 /* ---------- Fotos ---------- */
 .product-list img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; margin-bottom: 1rem; }
-.studio-video { width: 100%; max-width: 960px; display: block; border-radius: var(--r); box-shadow: var(--schatten); background: var(--beere); aspect-ratio: 16 / 9; }
+.video-frame { max-width: 960px; border-radius: var(--r); overflow: hidden; box-shadow: var(--schatten); background: var(--beere); transform: translateZ(0); }
+.video-frame video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: var(--beere); }
 .certs .ph { background: #fff; }
 
 /* ---------- Original-Logo ---------- */
