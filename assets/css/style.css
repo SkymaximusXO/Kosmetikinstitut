@@ -433,3 +433,13 @@ form .btn { margin-top: 1.25rem; cursor: pointer; }
 }
 .site-header.scrolled::before { opacity: 1; }
 .site-header.menu-open::before { opacity: 0; }
+
+/* Quadratisches Bild mit Schrift: vollständig zeigen */
+.gallery .ph.ph-whole { aspect-ratio: 1; grid-row: auto; border-radius: var(--r); align-self: start; }
+.gallery:has(.ph-whole) { align-items: start; }
+@media (max-width: 760px) { .gallery .ph.ph-whole { aspect-ratio: 1; } }
+@media (min-width: 761px) {
+  .gallery:has(.ph-whole) { align-items: stretch; }
+  .gallery:has(.ph-whole) .ph.ph-whole { grid-column: span 6; grid-row: span 2; }
+  .gallery:has(.ph-whole) .ph:nth-child(n+2) { grid-column: span 6; aspect-ratio: auto; min-height: 0; border-radius: var(--r); }
+}
